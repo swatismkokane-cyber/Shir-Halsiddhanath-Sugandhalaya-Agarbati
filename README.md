@@ -272,7 +272,7 @@ function showMobile() {
 
 function orderProduct(i) {
  if(!mobile) {
-  alert("पहले मोबाइल नंबर सेट करें");
+  alert("9986315063");
   return;
  }
  let text = "नमस्ते, मुझे "+products[i].name+
